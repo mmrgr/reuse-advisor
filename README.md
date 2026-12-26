@@ -243,6 +243,6 @@ Use $open-source-reuse-advisor to find existing open-source projects similar to 
 
 ## License
 
-This project is licensed under the MIT License.
+Original project content is licensed under [MITNC-1.1 (MIT + No Capture)](LICENSE), a source-available license rather than an OSI-approved open-source license.
 
 Copyright and license details should be kept in the repository's `LICENSE` file when publishing.
